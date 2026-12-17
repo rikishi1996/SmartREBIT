@@ -1,0 +1,24 @@
+{
+	admin off
+	skip_install_trust
+	auto_https disable_redirects
+}
+
+https://91.99.8.1 {
+	tls force_automate {
+		issuer acme https://acme-v02.api.letsencrypt.org/directory {
+			profile shortlived
+		}
+	}
+
+	@site path /health.txt /channel/manifest.json /releases/*
+	handle @site {
+		root * /srv/smartrebit-update/public
+		header /channel/manifest.json Cache-Control "no-store"
+		header X-Content-Type-Options nosniff
+		file_server
+	}
+	handle {
+		respond 404
+	}
+}

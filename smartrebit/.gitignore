@@ -1,0 +1,9 @@
+.work/
+.secrets/
+dist/
+__pycache__/
+*.pfx
+*.pem.private
+*.part
+third-party/WindowInjection/WindowInjection/x64/
+config/release-key.pub

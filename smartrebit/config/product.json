@@ -1,0 +1,12 @@
+{
+  "name": "Smart REBIT",
+  "website": "https://www.smartrebit.it",
+  "language": "it",
+  "theme": "dark",
+  "idServer": "91.99.8.1:21116",
+  "relayServer": "91.99.8.1:21117",
+  "publicKey": "",
+  "updateOrigin": "https://91.99.8.1",
+  "serviceName": "Smart REBIT",
+  "androidSigningCertificateSha256": "5626965374bcaa7a6f7bcaacc10d5176fa85080b12ea4e6a6e9fbbffaddbd13a"
+}

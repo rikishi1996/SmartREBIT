@@ -1,0 +1,14 @@
+{
+  "tag": "1.5.5",
+  "commit": "c8fcee54fa301850cbe22190e0c2dc38ba4f67bf",
+  "hbbCommonCommit": "4aa4ed26519b15ede45ca3fa5b955c687b4cd3ae",
+  "flutter": "3.24.5",
+  "androidNdk": "28.2.13676358",
+  "androidBuildTools": "36.1.0",
+  "cargoNdk": "3.1.2",
+  "rust": "1.75.0",
+  "vcpkg": "9e593bb18ea69cc5095e012465dcd675a822ed0d",
+  "windowsEngineSha256": "ec8cabf36ee4ff24c8d98de25b00e70781eb03876265aee84d0fe554a110036e",
+  "llvm": "23.1.7",
+  "llvmSha256": "3e54d03209f260e806a303304766ce1c8451b931f846fbfb94938416c632eac0"
+}
